@@ -7,9 +7,9 @@ import jwt from "jsonwebtoken";
  * @returns {string} - The generated JWT.
  */
 const generateToken = (user) => {
-  const payload = { id: user.id };
+  const payload = {id: user.id};
   const secret = process.env.JWT_SECRET;
-  const options = { expiresIn: "1h" };
+  const options = {expiresIn: "1h"};
 
   return jwt.sign(payload, secret, options);
 };
